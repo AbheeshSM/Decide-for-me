@@ -1,0 +1,77 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  color-scheme: light;
+  --body-bg: radial-gradient(circle at top left, rgba(168, 85, 247, 0.18), transparent 28%),
+              radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.16), transparent 23%),
+              linear-gradient(180deg, #ecfdf5 0%, #f8fafc 100%);
+  --text: #0f172a;
+  --subtext: #64748b;
+  --card-bg: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(248,244,255,0.96));
+  --panel-bg: linear-gradient(180deg, #ffffff, #f3f4ff);
+  --input-bg: #ffffff;
+  --input-border: rgba(167, 139, 250, 0.32);
+  --card-border: rgba(192, 132, 252, 0.22);
+  --panel-border: rgba(192, 132, 252, 0.14);
+  --badge-bg: linear-gradient(135deg, #ede9fe, #dbeafe);
+  --badge-text: #0f172a;
+  --shadow-color: rgba(15, 23, 42, 0.12);
+  --section-border: #e2e8f0;
+  --emoji-shadow: rgba(15, 23, 42, 0.18);
+}
+
+.dark {
+  color-scheme: dark;
+  --body-bg: radial-gradient(circle at top left, rgba(139, 92, 246, 0.18), transparent 28%),
+              radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.13), transparent 23%),
+              linear-gradient(180deg, #020617 0%, #111827 100%);
+  --text: #e2e8f0;
+  --subtext: #94a3b8;
+  --card-bg: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(30, 41, 59, 0.94));
+  --panel-bg: linear-gradient(180deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.88));
+  --input-bg: rgba(15, 23, 42, 0.8);
+  --input-border: rgba(96, 165, 250, 0.24);
+  --card-border: rgba(79, 70, 229, 0.18);
+  --panel-border: rgba(148, 163, 184, 0.15);
+  --badge-bg: linear-gradient(135deg, rgba(79, 70, 229, 0.16), rgba(14, 165, 233, 0.12));
+  --badge-text: #e2e8f0;
+  --shadow-color: rgba(15, 23, 42, 0.65);
+  --section-border: rgba(148, 163, 184, 0.25);
+  --emoji-shadow: rgba(0, 0, 0, 0.35);
+}
+
+body {
+  min-height: 100%;
+  background: var(--body-bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: none;
+  outline: none;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+input::placeholder {
+  color: var(--subtext);
+}
